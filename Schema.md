@@ -2,7 +2,7 @@
 
 | Column name     | Data type | Details  |
 |-----------------|-----------|----------|
-| Id              | integer   | not null |
+| id              | integer   | not null |
 | email           | string    | not null |
 | password_digest | string    | not null |
 | session_token   | string    | not null |
