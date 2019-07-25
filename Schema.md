@@ -14,6 +14,7 @@
 |-----------------|-----------|----------|
 | id              | integer   | not null, primary key |
 | title           | string    | not null, indexed |
+| description     | string    | not null |
 | year            | integer   | not null |
 | maturity rating | string    | not null |
 | created_at      | datetime  | not null |
