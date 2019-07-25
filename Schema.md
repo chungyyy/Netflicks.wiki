@@ -16,7 +16,6 @@
 | title           | string    | not null, indexed |
 | year            | integer   | not null |
 | maturity rating | string    | not null |
-| watch_list_id   | integer   |          |
 | created_at      | datetime  | not null |
 | updated_at      | datetime  | not null |
 
@@ -42,6 +41,7 @@
 |-----------------|-----------|----------|
 | id              | integer   | not null, primary key |
 | profile_id      | integer   | not null, indexed |
+| video_id        | integer   | not null |
 | created_at      | datetime  | not null |
 | updated_at      | datetime  | not null |
 
