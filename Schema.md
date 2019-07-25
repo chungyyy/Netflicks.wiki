@@ -42,7 +42,7 @@
 |-----------------|-----------|----------|
 | id              | integer   | not null, primary key |
 | profile_id      | integer   | not null, indexed |
-| video_id        | integer   | not null |
+| video_id        | integer   | not null, indexed |
 | created_at      | datetime  | not null |
 | updated_at      | datetime  | not null |
 
